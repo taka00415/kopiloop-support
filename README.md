@@ -1,2 +1,3 @@
-# kopiloop-support
-Public support and privacy policy website for KopiLoop by TK App.
+# KopiLoop Support
+
+Public support and privacy policy pages for KopiLoop in Japanese and English.

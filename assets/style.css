@@ -1,0 +1,38 @@
+:root {
+    color-scheme: light;
+    --paper: #f3f6fc;
+    --surface: #fff;
+    --ink: #162541;
+    --body: #3b4b65;
+    --brand: #13498b;
+    --line: #d6dfef;
+    --tint: #e6effc;
+    font: 100%/1.72 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--body); }
+a { color: var(--brand); text-underline-offset: .24em; }
+a:focus-visible { outline: .18rem solid #1a5eb0; outline-offset: .22rem; border-radius: .1rem; }
+.frame { width: min(100% - 2rem, 58rem); margin-inline: auto; }
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.bar, .brand, nav { display: flex; align-items: center; }
+.bar { min-height: 4.5rem; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.25rem; padding-block: .7rem; }
+.brand { color: var(--ink); text-decoration: none; font-weight: 750; font-size: 1.3rem; letter-spacing: -.025em; }
+nav { gap: .35rem 1.15rem; flex-wrap: wrap; font-size: .9rem; }
+nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+nav [aria-current] { color: var(--ink); font-weight: 700; text-decoration-thickness: .13rem; }
+.skip { position: absolute; z-index: 2; transform: translateY(-120%); background: var(--surface); padding: .55rem; }
+.skip:focus { transform: none; }
+.hero { margin-block: clamp(1.3rem, 5vw, 3.4rem) 1.2rem; border-radius: 1.3rem; background: var(--tint); padding: clamp(1.2rem, 5vw, 3.25rem); }
+h1, h2 { color: var(--ink); line-height: 1.32; margin-block: 0 .55rem; overflow-wrap: anywhere; }
+h1 { font-size: clamp(1.9rem, 6vw, 3.2rem); }
+h2 { font-size: 1.17rem; }
+p { margin: 0; max-width: 47rem; }
+.date { margin-top: .85rem; font-size: .92rem; }
+.sections { background: var(--surface); border: 1px solid var(--line); border-radius: 1rem; padding-inline: clamp(1rem, 4vw, 2rem); }
+.sections section { padding-block: 1.35rem; }
+.sections section + section { border-top: 1px solid var(--line); }
+.contact { margin-top: 1.2rem; padding: clamp(1rem, 4vw, 2rem); border-radius: 1rem; background: var(--tint); }
+.contact a { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: .2rem; overflow-wrap: anywhere; font-weight: 650; }
+footer { font-size: .9rem; padding-block: 1.5rem 2rem; }
